@@ -1,0 +1,17 @@
+{
+  "auth": "zef:wayland",
+  "build-depends": [
+  ],
+  "depends": [
+  ],
+  "description": "A brand new and very nice module",
+  "name": "Mythod",
+  "provides": {
+    "Mythod": "lib/Mythod.rakumod"
+  },
+  "resources": [
+  ],
+  "test-depends": [
+  ],
+  "version": "0.0.1"
+}
